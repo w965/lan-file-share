@@ -1,0 +1,57 @@
+# Python 缓存与构建产物
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+.venv/
+venv/
+ENV/
+env/
+
+# 本项目运行时生成的状态、日志与隐私数据
+.server.json
+server.log
+*.log
+
+# 环境变量与本地配置
+.env
+.env.*
+!.env.example
+
+# 共享文件夹中的用户文件（仅保留目录结构与欢迎说明）
+shared/*
+!shared/.gitkeep
+!shared/欢迎使用.txt
+
+# 编辑器与 IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统临时文件
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
